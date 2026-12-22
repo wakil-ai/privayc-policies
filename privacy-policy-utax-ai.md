@@ -1,6 +1,6 @@
 # UTAX AI Privacy Policy
 
-**Last updated:** October 13, 2026
+**Last updated:** December 22, 2026
 **Effective date:** October 1, 2026
 
 This policy applies to the UTAX AI mobile application on iOS and Android.
@@ -24,18 +24,26 @@ The app may collect or process:
 - **Account information:** when you use Google Sign-In, your name, email address,
   Google account identifier, and profile image if provided by Google. When you use
   Telegram Sign-In, your Telegram account identifier, name, username, and profile
-  image if provided by Telegram. We also process authentication tokens and a
-  UTAX AI user/account identifier to verify your sign-in and associate your
-  conversations with your account. UTAX AI does not receive your Google or
-  Telegram password or sign-in codes.
+  image if provided by Telegram. When you use Sign in with Apple, your Apple ID
+  user identifier, your email address (which may be an Apple private relay
+  address), and your name if you choose to share it. We also process
+  authentication tokens and a UTAX AI user/account identifier to verify your
+  sign-in and associate your conversations with your account. UTAX AI does not
+  receive your Google, Telegram, or Apple ID password, or your Google or Telegram
+  sign-in codes.
+- **Phone number sign-in:** when you sign in with your phone number, we process
+  the number and a one-time SMS code. The code is sent through an SMS provider in
+  Uzbekistan and is used only to confirm that the number is yours.
 - **Contact phone number:** after signing in, you enter a contact phone number
   with its country code to complete registration. We store this number on your
   UTAX AI account as editable contact information, and display it in your profile,
   where you can correct or change it. We check its format but do not verify
-  ownership through SMS. It is separate from your verified sign-in identity and
-  is not used for advertising tracking.
+  ownership of a contact number through SMS. It is separate from your verified
+  sign-in identity and is not used for advertising tracking.
 - Chat messages and questions you submit.
 - Photos, camera images, and files you choose to attach to a chat.
+- **Voice recordings:** when you dictate a message, the voice recording is sent to
+  our server to turn it into text, and our API does not store the recording.
 - **Financial information you choose to submit:** for example, income, assets,
   debts, or other tax/accounting information contained in your messages or
   uploaded documents. Providing these details is optional; use general questions
@@ -81,8 +89,8 @@ UTAX AI does not access photos or files that you have not selected.
 
 We use information to:
 
-- Authenticate users through Google or Telegram Sign-In and maintain their
-  UTAX AI accounts.
+- Authenticate users through Google, Telegram, Apple, or phone number sign-in and
+  maintain their UTAX AI accounts.
 - Send your question and selected attachments to the UTAX AI service.
 - Create, maintain, and display your chat conversations.
 - Provide tax-related AI-assisted responses.
@@ -103,6 +111,10 @@ by those systems to provide, secure, maintain, and support the service.
   processing is described in the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Telegram** provides the Telegram Sign-In authentication service. Its
   independent processing is described in the [Telegram Privacy Policy](https://telegram.org/privacy).
+- **Apple** provides the Sign in with Apple authentication service. Its
+  independent processing is described in the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+- **An SMS provider in Uzbekistan** receives your phone number and the one-time
+  code to deliver the sign-in message.
 - **AI and storage providers** process submitted messages, selected attachments,
   and relevant account/conversation identifiers on our behalf to provide the
   service. We do not authorize these providers to use UTAX AI user content to
@@ -144,7 +156,7 @@ immediately erased by this process and remain subject to their applicable
 retention requirements. No fixed completion deadline is promised.
 
 If you cannot use in-app deletion, or want to request deletion of specific
-server-side chats or attachments, contact **support@utax.uz**. For Google
+server-side chats or attachments, contact **utaxsoliq@gmail.com**. For Google
 Sign-In accounts, use the associated email address where possible. For Telegram
 Sign-In accounts, include your Telegram username or account identifier so support
 can verify the request. You may also request deletion of specific conversations
@@ -154,7 +166,7 @@ authentication tokens, sign-in codes, or sensitive documents.
 
 Signing out or deleting the app alone does not delete server-side data. Contact
 support for the status of a deletion request. Deleting a UTAX AI account does not
-delete your Google or Telegram account or data independently held by those
+delete your Google, Telegram, or Apple account or data independently held by those
 providers.
 
 ## 8. Security and international processing
@@ -179,4 +191,4 @@ we will update the "Last updated" date and provide notice where required.
 ## 11. Contact
 
 For privacy, support, deletion requests, or general questions, contact
-**support@utax.uz**.
+**utaxsoliq@gmail.com**.

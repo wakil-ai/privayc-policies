@@ -15,7 +15,7 @@ unavailable; no fixed completion deadline is promised.
 If you use an older version, cannot sign in, or cannot confirm the request, use
 the email route below. Contact support to check deletion progress.
 
-Email [support@utax.uz](mailto:support@utax.uz?subject=UTAX%20AI%20account%20deletion).
+Email [utaxsoliq@gmail.com](mailto:utaxsoliq@gmail.com?subject=UTAX%20AI%20account%20deletion).
 Use the subject **UTAX AI account deletion** and state that you want your UTAX AI
 account and its associated data deleted. For Google Sign-In accounts, use the
 associated email address where possible. For Telegram Sign-In accounts, include
@@ -30,7 +30,7 @@ We may ask for information needed to verify that the request belongs to you.
 The request covers your UTAX AI account/profile and identifiers, server-side chat
 history (including previously soft-deleted chats), messages, uploaded attachments,
 and associated extracted text, inference history and AI/vector-index copies.
-It does not delete your Google or Telegram account or data held independently
+It does not delete your Google, Telegram, or Apple account or data held independently
 by those providers.
 Removing an account row alone does not constitute deletion of all this data.
 
@@ -57,6 +57,6 @@ deadline is promised on this page.
 
 ## Delete chat or attachment data without deleting your account
 
-You can also email support@utax.uz to request deletion of specific server-side chats or attachments while keeping your account. Include the approximate chat date or other non-sensitive identifying information.
+You can also email utaxsoliq@gmail.com to request deletion of specific server-side chats or attachments while keeping your account. Include the approximate chat date or other non-sensitive identifying information.
 
 For more information, see the [UTAX AI Privacy Policy](https://github.com/wakil-ai/privayc-policies/blob/main/privacy-policy-utax-ai.md).
